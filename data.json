@@ -1,0 +1,76 @@
+{
+  "site": {
+    "phone": "+7 (900) 000-00-02",
+    "email": "hello@detailing-spb.example",
+    "hours": "Ежедневно с 10:00 до 20:00",
+    "address": "Санкт-Петербург, проезд Моторов, 8"
+  },
+  "items": [
+    {
+      "id": "item0",
+      "name": "Комплексный уход",
+      "price": "24500",
+      "desc": "Мойка, полировка и защита лаком.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 0,
+      "badge": "В фокусе",
+      "visible": true
+    },
+    {
+      "id": "item1",
+      "name": "Полировка кузова",
+      "price": "12000",
+      "desc": "Удаление мелких царапин и потёртостей.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 1,
+      "badge": "",
+      "visible": true
+    },
+    {
+      "id": "item2",
+      "name": "Керамика",
+      "price": "16500",
+      "desc": "Защитный слой с водоотталкивающим эффектом.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 2,
+      "badge": "",
+      "visible": true
+    },
+    {
+      "id": "item3",
+      "name": "Химчистка салона",
+      "price": "14000",
+      "desc": "Чистка обивки, пола и багажника.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 3,
+      "badge": "",
+      "visible": true
+    },
+    {
+      "id": "item4",
+      "name": "Чистка дисков",
+      "price": "3200",
+      "desc": "Удаление битума и тормозной пыли.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 4,
+      "badge": "",
+      "visible": true
+    },
+    {
+      "id": "item5",
+      "name": "Детейлинг-мойка",
+      "price": "2900",
+      "desc": "Три фазы мойки и бесконтактная сушка.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 5,
+      "badge": "",
+      "visible": true
+    }
+  ]
+}
